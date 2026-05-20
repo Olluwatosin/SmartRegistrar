@@ -1,0 +1,17 @@
+node_modules
+.git
+.gitignore
+README.md
+.env
+venv
+__pycache__
+*.pyc
+.pytest_cache
+coverage
+.DS_Store
+.vscode
+.idea
+*.md
+docs/
+tests/
+

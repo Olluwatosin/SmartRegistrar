@@ -1,0 +1,3 @@
+staff_no,surname,firstname,othernames,email,phone,role_title,department,appointment_date,leave_balance
+STF/2024/001,Balogun,Adebayo,Olumide,balogun@jbu.edu.ng,08011111111,Lecturer,Computer Science,2024-01-15,21
+STF/2024/002,Nwosu,Ngozi,Chidinma,nwosu@jbu.edu.ng,08022222222,Senior Lecturer,English,2023-09-01,21
